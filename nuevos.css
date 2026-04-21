@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER: Imagen de fondo y altura */
+.header {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('./imagenes/vintage2.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 65vh;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 50px;
+    color: white;
+}
+
+/* Alineación de Logo y Menú */
+.header-nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.btn-regresar {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    padding: 5px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.logo-img {
+    height: 40px;
+    opacity: 0.8;
+}
+
+.nav {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav li a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav li a:hover {
+    color: #987632df;
+}
+
+.nav li {
+    font-size: 18px;
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+/* Tarjeta Central Blanca Translúcida */
+.tarjeta {
+    margin: auto;
+    background-color: rgba(253, 246, 246, 0.695);
+    padding: 20px 40px;
+    border-radius: 9px;
+    text-align: center;
+    color: #000000;
+}
+
+.tarjeta h1 {
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+/* Sección Negra */
+.sectionP {
+    background-color: #000000;
+    padding: 25px;
+    text-align: center;
+    color: #5d5c5c;
+}
+
+/* Galería de Artículos (Adaptada con Flex-wrap) */
+.description {
+    background-color: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite que las tarjetas bajen de fila */
+    gap: 25px;
+    padding: 60px 20px;
+}
+
+.description figure {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 320px; /* Ancho fijo para escritorio */
+}
+
+.description img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.description figcaption {
+    margin-top: 10px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* Footer */
+.footer {
+    background-color: #6b6c6c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer__logos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.footer__logos img {
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+
+/* --- REGLAS DE RESPONSIVIDAD --- */
+
+/* Tablets (1024px o menos) */
+@media (max-width: 1024px) {
+    .header {
+        padding: 20px 30px;
+    }
+    .description figure {
+        width: 45%; /* Mostramos 2 tarjetas por fila */
+    }
+}
+
+/* Móviles (768px o menos) */
+@media (max-width: 768px) {
+    .header {
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .header-nav-container {
+        flex-direction: column; /* Apila el logo y el menú verticalmente */
+        gap: 20px;
+    }
+
+    .nav {
+        flex-direction: column; /* El menú se vuelve una lista vertical */
+        gap: 10px;
+        text-align: center;
+    }
+
+    .tarjeta {
+        width: 95%;
+        margin: 30px 0;
+    }
+
+    .tarjeta h1 {
+        font-size: 28px;
+    }
+
+    .description figure {
+        width: 100%; /* Una sola tarjeta por fila en móviles */
+    }
+
+    .description {
+        padding: 40px 15px;
+    }
+}
+
+/* Móviles pequeños (480px o menos) */
+@media (max-width: 480px) {
+    .tarjeta h1 {
+        font-size: 22px;
+    }
+    .btn-regresar {
+        font-size: 12px;
+    }
+}

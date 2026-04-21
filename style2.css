@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER: Imagen de fondo y altura */
+.header {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('./imagenes/fondo.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 65vh;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 50px;
+    color: white;
+}
+
+/* Alineación de Logo a la izquierda y Menú a la derecha */
+.header-nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo-img {
+    height: 40px;
+    opacity: 0.8;
+}
+
+.nav {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.nav li a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav li a:hover {
+    color: #987632df;
+}
+
+.nav li {
+    font-size: 18px;
+    cursor: pointer;
+    opacity: 0.9;
+    color: rgb(145, 143, 143);
+}
+
+/* Tarjeta Central Blanca Translúcida */
+.tarjeta {
+    margin: auto;
+    background-color: rgba(255, 255, 255, 0.229);
+    padding: 20px 40px;
+    border-radius: 9px;
+    text-align: center;
+    color: #131212;
+}
+
+.tarjeta h1 {
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+/* Sección Menta */
+.sectionP {
+    background-color: #000000;
+    padding: 25px;
+    text-align: center;
+    color: #5d5c5c;
+}
+
+/* Galería de Artículos */
+.description {
+    background-color: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Importante para que las tarjetas bajen en pantallas chicas */
+    gap: 25px;
+    padding: 60px 20px;
+}
+
+.description figure {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 320px;
+}
+
+.description img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.description figcaption {
+    margin-top: 10px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* Footer Verde Oscuro */
+.footer {
+    background-color: #6b6c6c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer__logos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.footer__logos img {
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+
+/* ==========================================
+   CÓDIGO DE RESPONSIVIDAD (MEDIA QUERIES)
+   ========================================== */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1024px) {
+    .header {
+        padding: 20px;
+    }
+    .nav {
+        gap: 15px;
+    }
+    .description figure {
+        width: 45%; /* Dos tarjetas por fila en tablet */
+    }
+}
+
+/* Celulares (Pantallas pequeñas) */
+@media (max-width: 768px) {
+    .header {
+        height: auto; /* El header se ajusta al contenido */
+        padding-bottom: 50px;
+    }
+
+    .header-nav-container {
+        flex-direction: column; /* Logo arriba, Menú abajo */
+        gap: 20px;
+    }
+
+    .nav {
+        flex-direction: column; /* Menú en lista vertical */
+        text-align: center;
+        gap: 10px;
+    }
+
+    .tarjeta {
+        width: 90%;
+        margin-top: 30px;
+        padding: 15px;
+    }
+
+    .tarjeta h1 {
+        font-size: 26px;
+    }
+
+    .description figure {
+        width: 100%; /* Una tarjeta por fila en celular */
+    }
+}

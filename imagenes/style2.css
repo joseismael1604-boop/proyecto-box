@@ -1,0 +1,30 @@
+h1{
+    color: red;
+    text-align: center;
+    text-decoration: underline;
+    font-size: xx-large;
+    font-style: normal;
+}
+h2{
+    color: blue;
+    text-align: right;
+    text-decoration: overline;
+    font-size: xx-small;
+    font-style: italic;
+}
+h3{
+    color: black;
+    text-align: left;
+    text-decoration: line-through;
+    font-size: medium;
+    font-style: oblique;
+}
+h4{
+    color: yellow;
+    font-size: larger;
+
+}
+h5{
+    color: green;
+    font-size: xx-large;
+}
